@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Katalog Bengkel Arjuna Motor 2</title>
+  <link rel="stylesheet" href="css/style4.css">
+</head>
+<body>
+  <header>
+    <h1>Arjuna Motor 2</h1>
+    <p>Solusi Servis & Suku Cadang Motor Terpercaya</p>
+  </header>
+
+  <main class="catalog">
+    <div class="product">
+      <img src="asset/oli.jpg" alt="Oli Mesin">
+      <h3>Oli Mesin Premium</h3>
+      <p>Menjaga performa mesin tetap optimal.</p>
+      <button onclick="showDetail('Oli Mesin Premium', 'Oli sintetis berkualitas tinggi untuk semua jenis motor. Dilengkapi aditif anti aus dan tahan panas. Harga: Rp115.000')">Detail</button>
+    </div>
+
+    <div class="product">
+      <img src="asset/ban.jpg" alt="Ban Motor">
+      <h3>Ban Tubeless GripPro</h3>
+      <p>Daya cengkram kuat di segala medan.</p>
+      <button onclick="showDetail('Ban Tubeless GripPro', 'Ban tubeless dengan pola tapak anti slip, cocok untuk perjalanan jauh dan harian. Harga: Rp320.000')">Detail</button>
+    </div>
+
+    <div class="product">
+      <img src="asset/busi.jpg" alt="Busi Motor">
+      <h3>Busi NGK Iridium</h3>
+      <p>Pembakaran lebih efisien & awet.</p>
+      <button onclick="showDetail('Busi NGK Iridium', 'Busi berkualitas tinggi untuk performa maksimal, cocok untuk motor injeksi dan karburator. Harga: Rp75.000')">Detail</button>
+    </div>
+
+    <div class="product">
+      <img src="asset/aki.jpg" alt="Aki Motor">
+      <h3>Aki Yuasa MF</h3>
+      <p>Start lebih cepat dan tahan lama.</p>
+      <button onclick="showDetail('Aki Yuasa MF', 'Aki bebas perawatan (maintenance free) dengan daya tahan tinggi. Harga: Rp280.000')">Detail</button>
+    </div>
+
+    <div class="product">
+      <img src="asset/servis.jpg" alt="Servis Lengkap">
+      <h3>Paket Servis Lengkap</h3>
+      <p>Perawatan rutin untuk motor kesayanganmu.</p>
+      <button onclick="showDetail('Paket Servis Lengkap', 'Paket servis meliputi ganti oli, cek rem, rantai, busi, dan sistem kelistrikan. Harga mulai Rp150.000')">Detail</button>
+    </div>
+  </main>
+
+  <section id="detail" class="detail-box">
+    <h2 id="detail-title"></h2>
+    <p id="detail-desc"></p>
+    <button onclick="closeDetail()">Tutup</button>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Bengkel Arjuna Motor 2. Semua Hak Dilindungi.</p>
+  </footer>
+
+  <script>
+    function showDetail(title, desc) {
+      document.getElementById("detail-title").innerText = title;
+      document.getElementById("detail-desc").innerText = desc;
+      document.getElementById("detail").style.display = "block";
+    }
+
+    function closeDetail() {
+      document.getElementById("detail").style.display = "none";
+    }
+  </script>
+</body>
+</html>
